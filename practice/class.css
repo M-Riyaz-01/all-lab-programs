@@ -1,0 +1,20 @@
+.aff{
+    font-size: 20px;
+    font-style: italic;
+    color: blueviolet;
+}
+.a1{
+    color: coral;
+border: 2px solid black;
+font-size: 15px;
+}
+.a2{
+    color: rgb(237,87,28);
+    font-size: 17px;
+    font-style: italic;
+}
+.a3{
+    color: blueviolet;
+    font-size: 17px;
+    font-style: italic;
+}

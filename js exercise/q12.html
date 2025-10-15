@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JavaScript Clock</title>
+    <style>
+        div{
+            width:110px;
+            height: 40px;
+            display:flex;
+            flex-direction: column;
+            
+         
+            color: rgb(19, 19, 20);
+            background-color: rgb(230, 227, 218);
+            font-size: 30px;
+            
+           
+
+        }
+        body{
+            align-items: center;
+            display:flex;
+            flex-direction: column;
+        }
+    </style>
+</head>
+<body>
+    <h3>JavaScript Clock</h3>
+    <div id="myclock"></div>
+
+    <script>
+        function clock() {
+            let now = new Date(); 
+            var hours = now.getHours().toString();
+            var minutes = now.getMinutes().toString(); 
+            var seconds = now.getSeconds().toString();
+
+            
+            var timeval = `${hours}:${minutes}:${seconds}`;
+
+            document.getElementById("myclock").innerHTML = timeval;
+        }
+
+        setInterval(clock, 1000); 
+        clock(); 
+    </script>
+</body>
+</html>

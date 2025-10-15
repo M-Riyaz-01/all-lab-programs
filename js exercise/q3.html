@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <input type="number" id="num" placeholder="Enter the number">
+        <button onclick="showTable()">Show Table</button>
+        <p id="table"></p>
+        <script>
+            function showTable(){
+                let n=parseInt(document.getElementById("num").value);
+                let text="";
+                for(let i=1;i<=10;i++){
+                    text+=n+"x"+i+"="+(n*i)+"<br>";
+                }
+                document.getElementById("table").innerHTML=text;
+            }
+        </script>
+        </body>
+        </html>

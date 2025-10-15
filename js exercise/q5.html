@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <p id="largest"></p>
+        <script>
+            let arr=[34,12,56,89,23];
+            let max=arr[0];
+            for(let i=1;i<arr.length;i++){
+                if(arr[i]>max)max=arr[i];
+            }
+            document.getElementById("largest").innerHTML="Largest number="+max;
+        </script>
+        </body>
+        </html>
